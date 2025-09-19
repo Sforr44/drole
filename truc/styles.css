@@ -1,0 +1,23 @@
+body {
+    background-color: #000;
+}
+h1 {
+    color: #fff;
+}
+p {
+    color: #fff;
+}
+button {
+    background-color: #ff0000;
+    color: #f7f5f5;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.img {
+    width: 400px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
